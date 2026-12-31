@@ -62,6 +62,6 @@ The project includes 26 recorded validation tests and 35 figures documenting the
 
 ## Project Documentation
 
-[View Full Project Report (PDF)](Project%20Secure%20Home%20Network.pdf)
+[View Full Project Report (PDF)](https://github.com/joshkerley/IT-Portfolio/blob/main/Secure-Home-Network/Project-Secure-Home-Network.pdf)
 
 Sensitive information has been redacted for public release.
